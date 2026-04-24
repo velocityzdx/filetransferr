@@ -1,0 +1,10 @@
+{
+  "name": "file-transfer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Secure file transfer service powered by Cloudflare Pages + Workers + R2 + KV",
+  "scripts": {
+    "dev": "npx wrangler pages dev ./public --compatibility-date=2024-09-25",
+    "deploy": "npx wrangler pages deploy ./public"
+  }
+}

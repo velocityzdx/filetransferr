@@ -1,0 +1,17 @@
+name = "file-transfer"
+pages_build_output_dir = "./public"
+compatibility_date = "2024-09-25"
+
+# KV Namespace — stores file metadata as JSON
+# After creating the namespace via `npx wrangler kv namespace create FILE_META`
+# paste the id below
+[[kv_namespaces]]
+binding = "FILE_META"
+id = "PLACEHOLDER_KV_ID"
+
+# R2 Bucket — stores file binaries
+# After creating the bucket via `npx wrangler r2 bucket create file-transfer-store`
+# the bucket_name below should match
+[[r2_buckets]]
+binding = "FILE_STORE"
+bucket_name = "file-transfer-store"
